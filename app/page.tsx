@@ -4,14 +4,12 @@ import { RoadmapTimeline } from "@/components/roadmap-timeline";
 import { SectionHeading } from "@/components/section-heading";
 import { missionCards, stats } from "@/lib/content";
 
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-
 export default function Home() {
   return (
     <>
       <section className="relative min-h-[calc(100svh-10rem)] overflow-hidden bg-navy-950 text-white">
         <Image
-          src={`${basePath}/hero-pickleball.png`}
+          src="/hero-pickleball.png"
           alt="High school students playing pickleball on an outdoor athletic court"
           fill
           priority

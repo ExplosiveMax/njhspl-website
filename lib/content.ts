@@ -19,8 +19,6 @@ import {
   Users
 } from "lucide-react";
 
-export const contactEmail = "info@njhspl.org";
-
 export const navItems = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
@@ -267,7 +265,6 @@ export const leadershipPlaceholders = [
 ];
 
 export const footerLinks = [
-  { label: "Email", href: `mailto:${contactEmail}`, icon: Mail },
   { label: "Instagram", href: "#", icon: Newspaper },
   { label: "LinkedIn", href: "#", icon: Building2 },
   { label: "Contact", href: "/contact", icon: Mail }
